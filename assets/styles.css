@@ -19,3 +19,15 @@ html[lang="zh-CN"] body{font-family:'Noto Sans SC','DM Sans',sans-serif}html[lan
 .clean-steps span{font-size:10px;font-weight:700;color:var(--navy);white-space:nowrap}
 .art-footnote{margin:0;font-size:9px;letter-spacing:.18em;color:#71858a;text-align:center}
 @media(max-width:700px){.hero-art{height:300px;padding:12px}.clean-art{padding:18px}.clean-mark{width:82px;height:82px;font-size:30px}.clean-orbit{width:145px;height:145px}.clean-copy{max-width:160px;padding:10px}.clean-copy strong{font-size:11px}.clean-copy span{font-size:9px}.clean-steps>div{padding:8px 6px;gap:5px}.clean-steps span{font-size:9px}}
+
+/* Final hero artwork: remove floating speech-card treatment */
+.clean-art{justify-content:space-between;padding:28px 32px}
+.clean-art-head{padding-bottom:14px;border-bottom:1px solid #cbdcd6}
+.clean-art-center{min-height:150px;flex:1}
+.clean-orbit{width:172px;height:172px;border-color:#b4cec5}
+.clean-mark{width:116px;height:116px;box-shadow:0 16px 34px #19334d1c}
+.clean-art-message{position:relative;z-index:2;text-align:center;margin:0 auto 18px;display:flex;flex-direction:column;gap:7px}
+.clean-art-message strong{font-size:17px;line-height:1.4;color:var(--navy);font-weight:700}
+.clean-art-message span{font-size:11px;line-height:1.5;color:#657982}
+.clean-steps{border-top:1px solid #cbdcd6;padding-top:14px}
+@media(max-width:700px){.clean-art{padding:18px}.clean-art-center{min-height:120px}.clean-orbit{width:142px;height:142px}.clean-mark{width:92px;height:92px}.clean-art-message strong{font-size:14px}.clean-art-message span{font-size:10px}}

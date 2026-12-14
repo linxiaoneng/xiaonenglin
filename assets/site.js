@@ -70,7 +70,23 @@ const translations={
 "CarePath China · Non-medical patient coordination support · Guangzhou, China":"CarePath China · 非医疗就医协调支持 · 中国广州",
 "EXPLORE":"探索","COMPANY":"关于我们","IMPORTANT":"重要信息","Privacy":"隐私声明","Terms":"服务条款","Disclaimer":"免责声明","Contact":"联系我们","FAQ":"常见问题",
 "BACK TO HOME":"返回首页","Privacy Notice":"隐私声明","Website Terms":"网站条款","Non-Medical Service Disclaimer":"非医疗服务免责声明",
-"LEGAL INFORMATION · DRAFT":"法律信息 · 草案","IMPORTANT INFORMATION":"重要信息"
+"LEGAL INFORMATION · DRAFT":"法律信息 · 草案",
+"This draft notice describes the intended approach for the CarePath China website. It must be reviewed and completed by qualified counsel before launch.":"本隐私声明草案说明 CarePath China 网站拟采用的信息处理方式。正式上线前，须由合资格法律顾问审阅并补充完整。",
+"Information submitted":"提交的信息",
+"The current website enquiry form is a demonstration and does not transmit or store submissions. Do not submit sensitive personal or medical information.":"目前网站咨询表单仅为演示，不会传输或存储提交内容。请勿提交敏感个人或医疗信息。",
+"Future processing":"未来的信息处理",
+"Before any live form is enabled, the operating entity must identify the data controller, purposes, legal basis, recipients, retention period, security measures and user rights.":"启用真实表单前，运营主体必须明确个人信息处理者、处理目的、法律依据、接收方、保存期限、安全措施及用户权利。",
+"Official contact details will be published after they are confirmed.":"官方联系信息将在确认后公布。",
+"This is a draft for review and is not a substitute for legal advice. Complete it with the operating entity, governing law, contact details and final service agreement before launch.":"本文件为待审阅草案，不能替代法律意见。正式上线前，应补充运营主体、适用法律、联系方式及最终服务协议。",
+"Nature of information":"信息性质",
+"Website content is general information only and may change. It is not medical advice and does not create a provider-patient relationship.":"网站内容仅供一般信息参考，且可能发生变化；不构成医疗建议，也不建立医疗服务提供者与患者之间的关系。",
+"Service agreements":"服务协议",
+"Any coordination service is subject to a separate written agreement defining scope, fees, responsibilities and cancellation terms.":"任何协调服务均须另行签订书面协议，明确服务范围、费用、责任及取消条款。",
+"Third-party institutions":"第三方机构",
+"Hospitals independently determine registration, appointments, clinical decisions, treatment and charges.":"挂号、预约、临床决定、治疗及收费均由医院独立决定。",
+"CarePath China provides non-medical coordination and practical support services only. We are not a healthcare provider and do not provide medical advice, diagnosis, treatment, clinical interpretation or medical recommendations.":"CarePath China 仅提供非医疗性质的协调及实际事务支持服务。我们不是医疗服务提供者，不提供医疗建议、诊断、治疗、临床翻译或医疗推荐。",
+"All medical decisions and services are provided solely by licensed healthcare professionals and healthcare institutions. Hospitals independently determine appointment availability, registration requirements, admission, treatment and fees.":"所有医疗决定及医疗服务均由持牌医疗专业人员和医疗机构提供。预约名额、挂号要求、入院、治疗及费用均由医院独立决定。",
+"Hospital information on this website is for general reference and does not imply endorsement, authorization or partnership unless expressly stated in writing.":"本网站上的医院信息仅供一般参考，除非另有明确书面说明，否则不代表医院认可、授权或合作关系。","IMPORTANT INFORMATION":"重要信息"
 };
 let lang=localStorage.getItem('carepath-language')||'en';
 function apply(){
